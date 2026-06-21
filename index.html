@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazing Image Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <h1 class="title">✨ Image Gallery ✨</h1>
+
+    <p class="subtitle">
+        Explore Beautiful Nature, Animals and Flowers 🌸🦋🌳
+    </p>
+
+    <div class="filter-buttons">
+        <button onclick="filterImages('all')">All</button>
+        <button onclick="filterImages('nature')">Nature</button>
+        <button onclick="filterImages('animals')">Animals</button>
+        <button onclick="filterImages('flowers')">Flowers</button>
+    </div>
+
+    <div class="gallery">
+
+        <!-- Nature -->
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=600"
+             class="nature" alt="Nature">
+
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600"
+             class="nature" alt="Nature">
+
+        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600"
+             class="nature" alt="Nature">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600"
+             class="nature" alt="Nature">
+
+        <!-- Animals -->
+        <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?w=600"
+             class="animals" alt="Animal">
+
+        <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=600"
+             class="animals" alt="Animal">
+
+        <img src="https://images.unsplash.com/photo-1548767797-d8c844163c4c?w=600"
+             class="animals" alt="Animal">
+        <img src="https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?w=600"
+             class="animals" alt="Animal">
+
+        <!-- Flowers -->
+        <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=600"
+             class="flowers" alt="Flower">
+
+        <img src="https://images.unsplash.com/photo-1468327768560-75b778cbb551?w=600"
+             class="flowers" alt="Flower">
+
+        <img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?w=600"
+             class="flowers" alt="Flower">
+        <img src="https://images.unsplash.com/photo-1562690868-60bbe7293e94?w=600"
+             class="flowers" alt="Flower">
+
+    </div>
+
+    <div class="lightbox" id="lightbox">
+
+        <span class="close">&times;</span>
+
+        <button class="prev">&#10094;</button>
+
+        <img id="lightbox-img" src="" alt="">
+
+        <button class="next">&#10095;</button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
